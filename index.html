@@ -169,6 +169,14 @@ nav .wrap{height:88px;transition:height .35s}nav.solid .wrap{height:66px}
 nav .mono{height:56px;transition:height .35s,filter .3s}nav.solid .mono{height:38px}
 nav:not(.solid) .brand{text-shadow:0 1px 14px rgba(0,0,0,.65)}
 @media(max-width:700px){nav .wrap{height:76px}nav.solid .wrap{height:60px}.brand{gap:10px;font-size:10.5px;letter-spacing:.18em}nav.solid .brand{font-size:9.5px}nav .mono{height:44px}nav.solid .mono{height:34px}}
+.pill{border-radius:3px;padding:18px 44px;background:radial-gradient(120% 90% at 100% 0%,rgba(184,154,88,.18),transparent 55%),linear-gradient(160deg,#0f4538,#0a3228 55%,#072219);border:1px solid rgba(184,154,88,.6);box-shadow:0 40px 80px -40px rgba(0,0,0,.75)}
+.pill::after{content:"";position:absolute;inset:9px;border:1px solid rgba(184,154,88,.22);pointer-events:none}
+.pi{border-bottom:1px solid rgba(184,154,88,.24);padding:32px 0}
+.pi i{width:54px;height:54px;color:#d8be83;border:1px solid rgba(184,154,88,.7);background:rgba(184,154,88,.08);transition:background .4s,border-color .4s,color .4s}
+.pi svg{stroke-width:1.2}
+.pi h3{color:var(--ink);font-size:23px;letter-spacing:.02em}
+@media(hover:hover){.pi:hover i{background:var(--gold);border-color:var(--gold);color:#06231e}}
+@media(max-width:700px){.pill{padding:8px 26px}.pi{padding:26px 0}.pi h3{font-size:20px}}
 </style>
 </head>
 <body>
